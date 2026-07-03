@@ -11,22 +11,22 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Nunito+Sans:wght@300;400;500&display=swap">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"  crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link rel="stylesheet" href="style.css">
     <link href="https://cdn.jsdelivr.net/npm/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
 </head>
-
-<body class="bg-black">
+<body>
   
-  <div class="blob blob-1" aria-hidden="true"></div>
+<div class="blob blob-1" aria-hidden="true"></div>
 <div class="blob blob-2" aria-hidden="true"></div>
+<div class="blob blob-3" aria-hidden="true"></div>
 
   <!-- Navbar -->
-<nav class="navbar m-auto col-11 col-lg-5 p-3 mt-4 navbar-expand-lg fixed-top">
+<nav class="navbar p-3 navbar-expand-lg fixed-top">
   <div class="container">
     <a class="navbar-brand" href="index.html"><img src="assets/img/logo.webp" width="35" height="35" alt="nav-logo"></a>
     
-    <button class="navbar-toggler" style="color: #6e42c15d;" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+    <button class="navbar-toggler font-logo" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
       <i class='bx bx-menu font-logo'></i>
     </button>
 
@@ -46,11 +46,11 @@
         </li> 
       </ul>
 
-       <span class="icone">
+      
           <a class="nav-link" href="https://github.com/Official192" target="_blank" aria-label="My Github">
             <i class="bx bxl-github font-logo"></i>
           </a>
-      </span>
+
       
     </div>
   </div>
@@ -59,18 +59,18 @@
 <!-- Main Section -->
 
 <main class="mt-5">
-  <div class="container-fluid pt-5">
+  <div class="container-fluid mt-5 pt-5">
 
-   <div class="row">
+   <div class="row justify-content-center">
 
-    <div class="col-11 col-md-7 mt-5">
+    <div class="col-11 col-md-8 col-lg-7 mt-5">
 
-      <span class="activetext px-3 py-1">
-        <div class="activebar"></div>
+      <div class="activetext px-3 py-1">
+        <span class="activebar"></span>
         Available For Projects
-  </span>
+      </div>
 
-      <h1 class="display-3 mt-3" style="font-weight:500;">Hi, I'm <span style="color:#8000FF">Hanif</span></h1>
+      <h1 class="display-3 mt-3">Hi, I'm <span class="name">Hanif</span></h1>
       <p class="lead">Passionate Web Designer and Developer dedicated to building clean, performant web applications.
       With expertise in modern frontend technologies.</p>
         
@@ -80,9 +80,8 @@
         </div>
     </div>
     
-    <div class="col-md-3 col-lg-2 mt-5 col-7">
-           <img src="assets/img/profile_picture.webp" fetchpriority="high" class="img-fluid rounded-circle"
-            alt="Portrait of Muhammad Hanif">
+    <div class="col-md-3 col-lg-2 col-7 mt-5">
+      <img src="assets/img/profile_picture.webp" fetchpriority="high" class="img-fluid rounded-circle" alt="Portrait of Muhammad Hanif">
     </div>
 
    </div>
@@ -95,7 +94,7 @@
 <section id="work">
   <div class="container mt-5 mb-5">
 
-  <div class="row gap-4">
+  <div class="row justify-content-center gap-4">
 
     <div class="cardm col-7 col-md-4 col-lg-3 p-0">
      
@@ -140,7 +139,7 @@
   <div class="mt-5 container">
     <h4>Recent Projects</h4>
   
-  <div class="row text-center gap-5 p-3">
+  <div class="row text-center justify-content-center gap-5 p-3">
 
     <div class="cardm col-10 col-md-4 col-lg-3 p-0">
 
@@ -199,10 +198,10 @@
   <section id="about" class="container w-75 mt-5 p-4">
     <h3>About Me</h3>
     <div id="bar" class="mx-auto mb-4"></div>
-    <div class="row">
+    
+    <div class="row justify-content-center">
       
     <div class="col-12 col-lg-7 col-md-9">
-
     <p style="margin-bottom: 40px;">Currently pursuing my HDSE at Aptech Learning, I have developed a 
       deep technical foundation in programming and UI/UX design. I focus on writing maintainable code and 
       creating intuitive interfaces that solve real-world problems.</p>
@@ -212,7 +211,6 @@
 <div class="d-none d-lg-block vr p-0" style="color: #6f42c1; opacity: 1;"></div>
 
     <div class="col-12 col-lg-4">
-
       <h4 class="mt-0 text-white text-start">Experience</h4>
         <span style="color: #935afe;"> 3+ Years</span>
 
@@ -235,9 +233,9 @@
      <div class="container mt-5">
       <h3>Get in Touch</h3>
 
-    <div class="row p-4">
-      <div class="cardm col-11 col-md-6 col-lg-4">
+    <div class="row justify-content-center p-4">
 
+    <div class="cardm col-11 col-md-6 col-lg-4 p-4">
      <form action="https://formsubmit.co/business12392@gmail.com" method="POST">
 
         <label for="name" class="form-label">Name</label>
@@ -251,19 +249,17 @@
 
         <button class="btn btn-purple mt-3" type="submit">Submit Here</button>
 
-         </form>
-      </div>
-
+      </form>
+    </div>
    </div>
   </div>
-  </section>
-
+</section>
 
   <!-- Footer -->
 
-  <footer><p class="m-0 p-1 mb-1 text-center">© Created by Muhammad Hanif</p></footer>
+  <footer><p class="m-0 py-2 text-center">© Created by Muhammad Hanif</p></footer>
 
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
 <script src="script.js" defer></script>
 </body>
 </html>
