@@ -1,25 +1,27 @@
-    :root {--main-color:#6f42c1; --glass: rgba(14,14,14); }
+    :root {--main-color:#6f42c1; --glass: rgba(255, 255, 255, 0.067); }
 
     body {
         color: #e0e0e0;
         font-family: 'Nunito Sans',sans-serif;
+        background-color: black;
         min-height: 100vh;
         }
 
         /* Navbar Section*/
         
-    nav{
+    .navbar{
       background: rgba(255, 255, 255, 0.062);
       border: rgba(128, 128, 128, 0.147) 1px solid;
       border-radius: 15px;
+      margin-top: 24px !important;
+      width: 630px;
+      max-width: 91%;
+      margin: auto;
       backdrop-filter: blur(90px);
-      list-style: none;
   }
          
     .navbar-nav{padding-right: 40px;}
-    .navbar a {color: white;}
-    .navbar a:hover {color: var(--main-color);}
-
+    .navbar a {color: white;} .navbar a:hover {color: var(--main-color);} p{color: rgb(175, 175, 175)}
  
     /* Active Bar */
 
@@ -60,16 +62,15 @@
     .blob {
         position: fixed;
         pointer-events: none;
-        width: 900px;
-        height: 900px;
-        background: radial-gradient(circle, rgba(110, 66, 193, 0.195) 24%, rgba(110, 66, 193, 0) 70%);
+        width: 350px;
+        height: 350px;
+        background: rgba(110, 66, 193, 0.195);
+        filter: blur(50px);
         border-radius: 50%;
         z-index: -1;
     }
 
-    .blob-1 {top: 35%; left: -20%;}
-    .blob-2 {bottom: 30%; right: -22%;}
-
+    .blob-1 {left: 0; top: 0;} .blob-2 {right: 0; top: 0;} .blob-3 {left: 21%; bottom: 0;}
 
     .icon-span{
         font-size: 2rem; 
@@ -89,20 +90,15 @@
         margin-top: 16px;
     }
 
-    .row{justify-content: center; align-items: center}
-    p{color: rgb(175, 175, 175)}
-
-
     /* Grids */
 
-    .cardm{
-    padding: 30px;
+    .cardm, #about{
     background: var(--glass);
+    backdrop-filter: blur(40px);
     border: 1px solid rgba(255, 255, 255, 0.1);
     border-radius: 15px;
     transition: transform 0.3s ease, background-color 0.3s ease;     
     }
-
 
     .cardm:hover{
         transform: translateY(-10px);
@@ -110,13 +106,7 @@
         box-shadow: 0 0 13px #4009a581;
         background-color: #33098036;
     }
-
-    #about{
-        border: 1px solid rgba(255, 255, 255, 0.1);
-        background-color: var(--glass);
-        border-radius: 20px;
-        padding: 20px;
-    }
+ 
 
 .counter {
         background: var(--glass);
@@ -176,7 +166,7 @@
         font-weight: 300;
     }
 
-    #work h2{color:#aa50ff; font-weight: 300}
+    h2{color:#aa50ff; font-weight: 300} h1{font-weight:500 !important;} .name{color:#9156ff;}
 
     /* Forms Section */
 
@@ -191,11 +181,7 @@
         box-shadow: 0 0 5px var(--main-color);
     }
 
-   #contact textarea {
-            height: 130px;
-            resize: none;
-            border: rgba(128, 128, 128, 0.416) 1px solid ;
-        }
+   #contact textarea {height: 130px; resize: none;}
 
     #bar {
         background-color: #6610f2;
@@ -204,24 +190,21 @@
         width: 60px;
     }
 
-
         /* Responsiveness */
         
     @media screen and (max-width: 420px) {
  
       .navbar ul, .navbar li{
-             display: inline-block !important;  
-             margin-top: 10px;   
-             padding-right: 0 !important; 
-             margin-left: 13px;
+            display: inline-block;  
+            margin-top: 10px;   
+            padding: 0; 
+            margin-left: 13px;
         }
 
-    main,.wrapper {text-align: center}
+    main, .wrapper, .btn-con, .icon-span {text-align: center; justify-content: center;}
 
     main p{font-size: large !important;}
 
-    .btn-con, .icon-span{justify-content: center; place-self: center}
-
-    #about{font-size:0.9rem}
+    #about{font-size:0.9rem;}
 
     }
