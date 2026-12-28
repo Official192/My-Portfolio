@@ -24,11 +24,6 @@ This is my official personal portfolio website designed to showcase my skills, c
 
 <br>
 
-# Demo
-**[Live!](https://my-portfolio-seven-nu-99.vercel.app)**
-
-<br>
-
 # Features
 - 🎨 **Modern Dark UI**: Features subtle neon accents and a glassmorphism navigation/card layout.
 - 📱 **Fully Responsive**: Optimized seamlessly for all device screens, from mobile to large desktops.
